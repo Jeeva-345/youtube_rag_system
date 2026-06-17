@@ -1,0 +1,182 @@
+{
+  "video_id": "N0SYCyS2xZA",
+  "language": "en",
+  "text": " Cloud Computing is a term that refers to the ability to access everything remotely on the internet, instead of locally on your devices. Everything you use, like mail, music, and video streaming apps, all have data that needs to be stored somewhere. That somewhere is really just a global network of computer clusters and servers, but the network of computer clusters doesn't quite have a ring to it, so we'll just call it the cloud. Here's a relatable example to help you understand. All of you are watching YouTube on some type of device with most of you on your phones and computers, but even someone tablets and TVs. How many videos have you watched today? And more importantly, how many of my videos have you watched? If you've watched them all, first of all, thank you. But secondly, this means you've watched about four gigabytes worth of content. Without cloud computing, you would have to store these four gigabytes on your local device just to be able to watch them. Combine that with everything else you watch on YouTube, and your device would be full in no time. Thankfully, YouTube has cloud-based storage, which means that my four gigabytes of videos are stored somewhere far away in a large and expensive cluster of computers and put on display to the internet. YouTube stores these videos so you don't have to. Cloud computing isn't a single piece of technology. Instead, it's a system which is made up of three main types of services. Software, platform, and infrastructure. Software as a service represents online software applications that manage every service for you. Dropbox is a great example of this. All you have to do is purchase the software and you can start uploading to the cloud. Dropbox handles everything. Platform as a service provider is managed pretty much everything, but allow you to handle the applications and data. This makes it primarily used as a platform for software development. HeroQu is the perfect example here. Developers are able to host their applications on the cloud without needing to worry about anything except the development of the application. Lastly, infrastructure as a service is used when you want more flexibility than platform as a service and want to handle the middleware and operating system components as well. Some cloud providers only offer one of these three services, but larger cloud computing services like Google Cloud, Amazon Web Services, and Microsoft Azure offer options for all three types of services. This has been Cloud Computing in two minutes. If you want more than two minutes, please like, subscribe, and leave a comment for what you'd like to see next. See you in the next video.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.42,
+      "text": "Cloud Computing is a term that refers to the ability to access everything remotely on the internet,"
+    },
+    {
+      "start": 6.42,
+      "end": 8.620000000000001,
+      "text": "instead of locally on your devices."
+    },
+    {
+      "start": 8.620000000000001,
+      "end": 16.26,
+      "text": "Everything you use, like mail, music, and video streaming apps, all have data that needs to be stored somewhere."
+    },
+    {
+      "start": 16.26,
+      "end": 21.400000000000002,
+      "text": "That somewhere is really just a global network of computer clusters and servers,"
+    },
+    {
+      "start": 21.400000000000002,
+      "end": 27.66,
+      "text": "but the network of computer clusters doesn't quite have a ring to it, so we'll just call it the cloud."
+    },
+    {
+      "start": 28.14,
+      "end": 31.22,
+      "text": "Here's a relatable example to help you understand."
+    },
+    {
+      "start": 31.22,
+      "end": 36.620000000000005,
+      "text": "All of you are watching YouTube on some type of device with most of you on your phones and computers,"
+    },
+    {
+      "start": 36.620000000000005,
+      "end": 39.26,
+      "text": "but even someone tablets and TVs."
+    },
+    {
+      "start": 39.26,
+      "end": 41.38,
+      "text": "How many videos have you watched today?"
+    },
+    {
+      "start": 41.38,
+      "end": 44.82,
+      "text": "And more importantly, how many of my videos have you watched?"
+    },
+    {
+      "start": 44.82,
+      "end": 47.82,
+      "text": "If you've watched them all, first of all, thank you."
+    },
+    {
+      "start": 47.82,
+      "end": 53.1,
+      "text": "But secondly, this means you've watched about four gigabytes worth of content."
+    },
+    {
+      "start": 53.18,
+      "end": 59.5,
+      "text": "Without cloud computing, you would have to store these four gigabytes on your local device just to be able to watch them."
+    },
+    {
+      "start": 59.5,
+      "end": 64.34,
+      "text": "Combine that with everything else you watch on YouTube, and your device would be full in no time."
+    },
+    {
+      "start": 64.34,
+      "end": 71.62,
+      "text": "Thankfully, YouTube has cloud-based storage, which means that my four gigabytes of videos are stored somewhere far away"
+    },
+    {
+      "start": 71.62,
+      "end": 76.34,
+      "text": "in a large and expensive cluster of computers and put on display to the internet."
+    },
+    {
+      "start": 76.34,
+      "end": 79.5,
+      "text": "YouTube stores these videos so you don't have to."
+    },
+    {
+      "start": 79.5,
+      "end": 82.94,
+      "text": "Cloud computing isn't a single piece of technology."
+    },
+    {
+      "start": 82.94,
+      "end": 87.86,
+      "text": "Instead, it's a system which is made up of three main types of services."
+    },
+    {
+      "start": 87.86,
+      "end": 91.62,
+      "text": "Software, platform, and infrastructure."
+    },
+    {
+      "start": 91.62,
+      "end": 97.78,
+      "text": "Software as a service represents online software applications that manage every service for you."
+    },
+    {
+      "start": 97.78,
+      "end": 100.42,
+      "text": "Dropbox is a great example of this."
+    },
+    {
+      "start": 100.42,
+      "end": 104.94,
+      "text": "All you have to do is purchase the software and you can start uploading to the cloud."
+    },
+    {
+      "start": 104.94,
+      "end": 107.14,
+      "text": "Dropbox handles everything."
+    },
+    {
+      "start": 107.14,
+      "end": 113.94,
+      "text": "Platform as a service provider is managed pretty much everything, but allow you to handle the applications and data."
+    },
+    {
+      "start": 113.94,
+      "end": 118.42,
+      "text": "This makes it primarily used as a platform for software development."
+    },
+    {
+      "start": 118.42,
+      "end": 121.26,
+      "text": "HeroQu is the perfect example here."
+    },
+    {
+      "start": 121.26,
+      "end": 128.74,
+      "text": "Developers are able to host their applications on the cloud without needing to worry about anything except the development of the application."
+    },
+    {
+      "start": 128.74,
+      "end": 134.66,
+      "text": "Lastly, infrastructure as a service is used when you want more flexibility than platform as a service"
+    },
+    {
+      "start": 134.66,
+      "end": 139.06,
+      "text": "and want to handle the middleware and operating system components as well."
+    },
+    {
+      "start": 139.06,
+      "end": 146.3,
+      "text": "Some cloud providers only offer one of these three services, but larger cloud computing services like Google Cloud,"
+    },
+    {
+      "start": 146.3,
+      "end": 152.06,
+      "text": "Amazon Web Services, and Microsoft Azure offer options for all three types of services."
+    },
+    {
+      "start": 152.06,
+      "end": 154.57999999999998,
+      "text": "This has been Cloud Computing in two minutes."
+    },
+    {
+      "start": 154.57999999999998,
+      "end": 159.57999999999998,
+      "text": "If you want more than two minutes, please like, subscribe, and leave a comment for what you'd like to see next."
+    },
+    {
+      "start": 159.57999999999998,
+      "end": 160.74,
+      "text": "See you in the next video."
+    }
+  ]
+}
